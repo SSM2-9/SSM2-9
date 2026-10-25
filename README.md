@@ -1,4 +1,4 @@
-<h3 align="center">An aspiring programmer and researcher</h3>
+<h3 align="center">Undergraduate at MBZUAI | Programmer and Researcher</h3>
 
 
 
