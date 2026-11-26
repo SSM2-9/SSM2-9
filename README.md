@@ -2,7 +2,7 @@
 
 
 
-- 💻 My portfolio [https://sakina-portfolio-seven.vercel.app](https://sakina-portfolio-seven.vercel.app)
+- 💻 My portfolio [https://ssm2-9.github.io/Portfolio/](https://ssm2-9.github.io/Portfolio/)
 
 - 📫 How to reach me **sakina.mohammed@mbzuai.ac.ae**
 
